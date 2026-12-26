@@ -62,5 +62,18 @@ export const screenshots: Screenshot[] = [
     sender: "Andrea Ortego",
     description: "Totita, hoy es un mes más de tu partida. Si bien, que te hayas ido significó que pudiera conocer aún más de ti -gracias a tu familia-, me hubiese gustado tener más tiempo para conocerlo desde ti... Más tiempo con tus abrazos, con tus memes, con tu presencia en general. Entiendo que es mi egoísmo, entiendo que era tu dolor, y que hiciste el mayor de tus esfuerzos por regalarnos más tiempo. Sólo que entender no resta mi necesidad y mi añoranza. \nAhora no puedo leer Femboy ni Tomboy sin pensarte, lo cual me da entre pena y risa 🤨",
     date: "Septiembre 2026",
+  },
+  {
+    id: "9",
+    image: "/screenshots/9.jpeg",
+    sender: "Demian Geraldo", 
+    description: "no recuerdo bajo qué contexto estábamos haciendo cosplay/disfrazados \nOkaerinasaimase, goshujin-sama! \nFue lo primero que me dijo apenas entré porque exigí al Tota de Maid, un buen amigo, siempre dispuesto a hacer sentir acompañados a todos <3",
+    date: "Diciembre 2026",
+  },
+  {
+    id: "10",
+    image: "/screenshots/10.jpeg",
+    sender: "Demian Geraldo",
+    date: "Diciembre 2026",
   }
 ];
