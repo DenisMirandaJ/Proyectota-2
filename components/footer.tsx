@@ -37,7 +37,7 @@ export function Footer() {
                   href="#recortes"
                   className="text-muted-foreground text-sm transition-colors hover:text-accent"
                 >
-                  Recortes de pantalla
+                  Conversaciones y recortes
                 </a>
               </li>
               <li>

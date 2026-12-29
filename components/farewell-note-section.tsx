@@ -7,13 +7,10 @@ export default function FarewellNoteSection() {
   return (
     <section className="container mx-auto px-4 py-16 md:py-24">
       <div className="mx-auto max-w-6xl">
-        <div className="mb-12 text-center">
+        <div className="mb-12 text-center hidden">
           <h2 className="mb-4 font-bold text-3xl text-foreground text-balance md:text-4xl">
             {farewellNote.title}
           </h2>
-          <p className="mx-auto max-w-3xl text-muted-foreground text-pretty leading-relaxed">
-            {farewellNote.description}
-          </p>
         </div>
 
         <Card className="overflow-hidden rounded-none border-2 border-border bg-card shadow-[10px_10px_0px_rgba(0,0,0,0.08)]">
@@ -25,8 +22,8 @@ export default function FarewellNoteSection() {
                 </p>
               </blockquote>
 
-              <p className="mt-6 max-w-2xl text-base leading-relaxed text-foreground/80 md:text-lg">
-                Leer estas palabras duele. Por eso esta imagen aparece en un espacio sereno, sin distraerla con otros elementos, para acompañarla con el silencio y el respeto que merece.
+              <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
+                {farewellNote.description}
               </p>
             </div>
 

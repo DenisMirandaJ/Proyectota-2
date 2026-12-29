@@ -7,10 +7,9 @@ export interface FarewellNote {
 }
 
 export const farewellNote: FarewellNote = {
-  title: "Una nota que merece su propio espacio",
+  title: "Palabras de su puño y letra",
   quote: "No fue culpa de nadie",
-  description:
-    "Hay recuerdos que necesitan un lugar aparte. Esta nota queda aquí, acompañada con el cuidado, el respeto y la sensibilidad que merece.",
+  description: "Conservado en su memoria.",
   image: "/images/farewell-note.png",
   alt: "Papel con el mensaje: no fue culpa de nadie",
 };

@@ -13,7 +13,7 @@ export default function ScreenshotsSection() {
         <div className="mb-4 inline-flex items-center gap-2 rounded-sm border-2 border-accent bg-accent/10 px-4 py-2">
           <Camera className="h-5 w-5 text-accent" />
           <span className="font-bold text-accent text-sm uppercase tracking-wide">
-            Recortes de Pantalla
+            Conversaciones y Recortes
           </span>
         </div>
         <h2 className="mb-4 font-bold text-3xl text-foreground text-balance md:text-4xl">

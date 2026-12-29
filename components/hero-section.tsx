@@ -1,5 +1,6 @@
 import { Heart } from "lucide-react";
 import Image from "next/image";
+import { MemorialCandle } from "./ui/candle";
 
 export const HeroSection = () => {
   return (
@@ -30,52 +31,53 @@ export const HeroSection = () => {
             <div className="absolute -bottom-3 left-6 h-3 w-8 bg-accent/60 shadow-[3px_3px_0px_rgba(0,0,0,0.15)]" />
             <div className="absolute -bottom-3 right-6 h-3 w-8 bg-primary/60 shadow-[3px_3px_0px_rgba(0,0,0,0.15)]" />
             <div className="mb-8">
-          <div className="flex items-center justify-center gap-8 mb-6">
-            <div className="relative">
-              <div className="relative w-48 h-48 rounded-full overflow-hidden border-4 border-[#C5852B] shadow-2xl">
-                <Image
-                  src="/images/portrait.jpeg"
-                  alt="Gonzalo Cornejo (Tota)"
-                  width={192}
-                  height={192}
-                  className="w-full h-full object-cover"
-                  priority
-                />
-              </div>
-              <div className="absolute -bottom-2 -right-2 z-20">
-                <div className="w-20 h-20 rounded-full overflow-hidden border-3 border-[#C5852B] shadow-lg bg-[#C5852B] flex items-center justify-center">
-                  <Image
-                    src="/images/kabuto.png"
-                    alt="Kabuto Discord Icon"
-                    width={80}
-                    height={80}
-                    className="w-full h-full object-contain p-1"
-                  />
+              <div className="flex items-center justify-center gap-8 mb-6">
+                <div className="relative">
+                  <div className="relative w-48 h-48 rounded-full overflow-hidden border-4 border-[#C5852B] shadow-2xl">
+                    <Image
+                      src="/images/portrait.jpeg"
+                      alt="Gonzalo Cornejo (Tota)"
+                      width={192}
+                      height={192}
+                      className="w-full h-full object-cover"
+                      priority
+                    />
+                  </div>
+                  <div className="absolute -bottom-2 -right-2 z-20">
+                    <div className="w-20 h-20 rounded-full overflow-hidden border-3 border-[#C5852B] shadow-lg bg-[#C5852B] flex items-center justify-center">
+                      <Image
+                        src="/images/kabuto.png"
+                        alt="Kabuto Discord Icon"
+                        width={80}
+                        height={80}
+                        className="w-full h-full object-contain p-1"
+                      />
+                    </div>
+                  </div>
                 </div>
               </div>
-            </div>
-          </div>
-          <h1 className="text-5xl md:text-7xl font-bold mb-4 text-balance ">
-            Gonzalo Cornejo (Tota)
-          </h1>
+              <h1 className="text-5xl md:text-7xl font-bold mb-4 text-balance ">
+                Gonzalo Cornejo (Tota)
+              </h1>
 
-          <p className="text-sm md:text-xl text-foreground/90 mb-6 font-mono">
-            1998 - 2025
-          </p>
+              <p className="text-sm md:text-xl text-foreground/90 mb-6 font-mono">
+                1998 - 2025
+              </p>
 
-          <div className="flex items-center justify-center gap-2 mb-8">
-            <Heart className="w-5 h-5 text-primary fill-primary" />
-            <p className="text-lg md:text-xl text-foreground/80 max-w-2xl mx-auto text-balance italic">
-              &quot;Siempre atento a los demás, siempre con una sonrisa. Así te
-              recordaremos.&quot;
-            </p>
-            <Heart className="w-5 h-5 text-primary fill-primary" />
-          </div>
+              <div className="flex items-center justify-center gap-2 mb-8">
+                <Heart className="w-5 h-5 text-primary fill-primary" />
+                <p className="text-lg md:text-xl text-foreground/80 max-w-2xl mx-auto text-balance italic">
+                  &quot;Siempre atento a los demás, siempre con una sonrisa. Así te
+                  recordaremos.&quot;
+                </p>
+                <Heart className="w-5 h-5 text-primary fill-primary" />
+              </div>
+              <MemorialCandle yearOfDeath={2025} />
 
-          <p className="text-base md:text-lg text-foreground/80 max-w-2xl mx-auto leading-relaxed text-pretty">
-            Este espacio está dedicado a honrar los recuerdos, la risa y el amor
-            compartido. Una celebración de una vida que tocó a tantos corazones.
-          </p>
+              <p className="text-base md:text-lg text-foreground/80 max-w-2xl mx-auto leading-relaxed text-pretty">
+                Este espacio está dedicado a honrar los recuerdos, la risa y el amor
+                compartido. Una celebración de una vida que tocó a tantos corazones.
+              </p>
             </div>
           </div>
         </div>
