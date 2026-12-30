@@ -4,6 +4,7 @@ import { HeroSection } from "@/components/hero-section";
 import MediaSection from "@/components/media-section";
 import MessagesSection from "@/components/messages-section";
 import { MotherTributeSection } from "@/components/mother-tribute-section";
+import VirtualWorldsSection from "@/components/virtual-worlds-section";
 import ScreenshotsSection from "@/components/screenshots-section";
 import { Separator } from "@/components/separator";
 
@@ -22,6 +23,7 @@ export default function Home() {
       <Separator />
       <MessagesSection />
       <Separator />
+      <VirtualWorldsSection />
       <Footer />
     </main>
   );
