@@ -8,9 +8,11 @@ interface ImageLightboxProps {
   src: string;
   alt: string;
   children: React.ReactNode;
+  customHoverMessage?: string; // Nueva prop para mensaje de selección personalizada
+  onClick?: () => void;
 }
 
-export function ImageLightbox({ src, alt, children }: ImageLightboxProps) {
+export function ImageLightbox({ src, alt, children, customHoverMessage, onClick }: ImageLightboxProps) {
   const [isOpen, setIsOpen] = useState(false);
 
   // Cerrar con tecla Escape
@@ -33,15 +35,15 @@ export function ImageLightbox({ src, alt, children }: ImageLightboxProps) {
   return (
     <>
       <button
-        onClick={() => setIsOpen(true)}
-        className="relative w-full cursor-zoom-in group/zoom"
+        onClick={onClick ? onClick : () => setIsOpen(true)}
+        className={`relative w-full ${onClick ? "cursor-pointer" : "cursor-zoom-in"} group/zoom`}
         aria-label="Ampliar imagen"
       >
         {children}
         {/* Indicador de zoom */}
         <div className="absolute bottom-2 right-2 flex items-center gap-1 rounded-sm bg-foreground/80 px-2 py-1 text-xs text-background opacity-0 transition-opacity group-hover/zoom:opacity-100">
           <ZoomIn className="h-3 w-3" />
-          <span>Ver más grande</span>
+          <span>{customHoverMessage || "Ver más grande"}</span>
         </div>
       </button>
 
