@@ -73,7 +73,7 @@ export default function VirtualWorldsSection() {
                     Mundos Virtuales
                 </h2>
                 <p className="mx-auto max-w-2xl text-muted-foreground text-pretty leading-relaxed">
-                    Muchos de los recuerdos deL Tota se encuentran en mundos virtuales, donde compartió momentos con amigos y seres queridos.
+                    Muchos de los recuerdos del Tota se encuentran en mundos virtuales, donde compartió momentos con amigos y seres queridos.
                 </p>
                 <p className={"mx-auto max-w-xl text-muted-foreground text-pretty leading-relaxed"}>
                     Presiona en las imagenes para ver un fragmento de los mundos que Gonzalo ayudó a construir
